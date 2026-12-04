@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **22** digests · **56** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **23** digests · **63** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 10:06 | 7 | [2026-12-04_1006.md](2026-12-04_1006.md) | Fears over OpenAI missing revenue targets prompt tech sell-off |
 | 09:45 | 2 | [2026-12-04_0945.md](2026-12-04_0945.md) | Сбер запустил первый в мире ИИ-переводчик непрерывной русской жестовой речи |
 | 09:18 | 3 | [2026-12-04_0918.md](2026-12-04_0918.md) | Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling |
 | 09:02 | 4 | [2026-12-04_0902.md](2026-12-04_0902.md) | Claude Coach: Wie ich mithilfe von KI meine Bestzeit im Halbmarathon schlagen wollte |
