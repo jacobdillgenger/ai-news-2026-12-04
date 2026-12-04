@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **8** digests · **19** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **9** digests · **20** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 04:26 | 1 | [2026-12-04_0426.md](2026-12-04_0426.md) | NVIDIA Outlines Four-Pillar Chip Safeguards After Senate Testimony |
 | 04:07 | 1 | [2026-12-04_0407.md](2026-12-04_0407.md) | I quit big tech to build with AI |
 | 03:39 | 3 | [2026-12-04_0339.md](2026-12-04_0339.md) | Qwen4-35B-A3B Brings 1M-Token Multimodal AI to Local Machines |
 | 03:10 | 1 | [2026-12-04_0310.md](2026-12-04_0310.md) | Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies |
