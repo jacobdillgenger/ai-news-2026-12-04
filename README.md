@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **51** digests · **233** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **52** digests · **236** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 20:44 | 3 | [2026-12-04_2044.md](2026-12-04_2044.md) | Post-quantum encryption upgrades could fall to cloud AI agents |
 | 20:26 | 4 | [2026-12-04_2026.md](2026-12-04_2026.md) | Nvidia не успевает сдать финансовый отчёт — напуганные инвесторы обвалили акции на 8 % |
 | 20:03 | 6 | [2026-12-04_2003.md](2026-12-04_2003.md) | IBM Research Finds Benign Activation Steering Raises Jailbreak Risk |
 | 19:37 | 6 | [2026-12-04_1937.md](2026-12-04_1937.md) | UBS-Report: 440 "Moonshot"-Milliardäre investieren fast 40 Prozent ihres Kapitals in KI |
