@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **55** digests · **248** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **56** digests · **254** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 22:13 | 6 | [2026-12-04_2213.md](2026-12-04_2213.md) | Second Circuit Clears Amended DMCA Claim Against OpenAI to Proceed |
 | 21:48 | 3 | [2026-12-04_2148.md](2026-12-04_2148.md) | Литий больше не нужен? В Австралии запустили батарею ёмкостью 800 кВт·ч из воды и масла |
 | 21:32 | 3 | [2026-12-04_2132.md](2026-12-04_2132.md) | Биткоин рухнул ниже $50 тыс. — инвесторов сильно напугало то, что ИИ когда-то может взлом… |
 | 21:11 | 6 | [2026-12-04_2111.md](2026-12-04_2111.md) | Anthropic Adds Pre-Storage File Checks to Claude Enterprise |
