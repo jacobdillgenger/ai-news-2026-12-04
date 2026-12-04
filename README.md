@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **29** digests · **100** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **30** digests · **108** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 12:29 | 8 | [2026-12-04_1229.md](2026-12-04_1229.md) | Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryp… |
 | 11:59 | 9 | [2026-12-04_1159.md](2026-12-04_1159.md) | Трамп спровоцировал новую «золотую лихорадку» на рынке доменов, переименовав ИИ в «супери… |
 | 11:37 | 7 | [2026-12-04_1137.md](2026-12-04_1137.md) | AI Deflation to Weigh on Indian IT Growth Until FY29: HSBC |
 | 11:18 | 7 | [2026-12-04_1118.md](2026-12-04_1118.md) | The Missing Layer in the Agentic AI Stack: Resilience |
