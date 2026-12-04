@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **9** digests · **20** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **10** digests · **23** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 04:48 | 3 | [2026-12-04_0448.md](2026-12-04_0448.md) | Three holes and a truck: What the PGA Tour’s AI playbook can teach enterprise IT |
 | 04:26 | 1 | [2026-12-04_0426.md](2026-12-04_0426.md) | NVIDIA Outlines Four-Pillar Chip Safeguards After Senate Testimony |
 | 04:07 | 1 | [2026-12-04_0407.md](2026-12-04_0407.md) | I quit big tech to build with AI |
 | 03:39 | 3 | [2026-12-04_0339.md](2026-12-04_0339.md) | Qwen4-35B-A3B Brings 1M-Token Multimodal AI to Local Machines |
