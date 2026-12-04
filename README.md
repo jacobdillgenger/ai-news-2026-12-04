@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **58** digests · **258** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **59** digests · **261** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 23:36 | 3 | [2026-12-04_2336.md](2026-12-04_2336.md) | TSMC Announces New Arizona Investment at Fab 5 Groundbreaking |
 | 23:11 | 2 | [2026-12-04_2311.md](2026-12-04_2311.md) | TSMC adds $100B to Arizona factory because everyone is thirsty for chips |
 | 22:43 | 2 | [2026-12-04_2243.md](2026-12-04_2243.md) | Business leaders warn AI boom could be leaving Black Americans behind |
 | 22:13 | 6 | [2026-12-04_2213.md](2026-12-04_2213.md) | Second Circuit Clears Amended DMCA Claim Against OpenAI to Proceed |
