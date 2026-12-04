@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **45** digests · **201** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **46** digests · **205** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 18:35 | 4 | [2026-12-04_1835.md](2026-12-04_1835.md) | AI and the power to transform society |
 | 18:18 | 8 | [2026-12-04_1818.md](2026-12-04_1818.md) | Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model |
 | 17:58 | 9 | [2026-12-04_1758.md](2026-12-04_1758.md) | OpenAI Announces ChatGPT Enterprise Discounts for California Agencies |
 | 17:32 | 7 | [2026-12-04_1732.md](2026-12-04_1732.md) | EU und acht Konzerne wollen mit Chip- und KI-Offensive zu USA und China aufschließen |
