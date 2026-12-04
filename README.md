@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **37** digests · **146** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **38** digests · **150** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 15:28 | 4 | [2026-12-04_1528.md](2026-12-04_1528.md) | Китайские ИИ-модели выявили десятки дыр в экспериментальных системах шифрования |
 | 15:05 | 8 | [2026-12-04_1505.md](2026-12-04_1505.md) | ‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for see… |
 | 14:38 | 6 | [2026-12-04_1438.md](2026-12-04_1438.md) | After the lattice scare, crypto’s quantum problem is still governance |
 | 14:12 | 8 | [2026-12-04_1412.md](2026-12-04_1412.md) | Christian Klein: »Über Menschen entscheiden bei uns Menschen« |
