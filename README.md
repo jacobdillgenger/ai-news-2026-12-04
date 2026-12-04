@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **25** digests · **71** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **26** digests · **77** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:02 | 6 | [2026-12-04_1102.md](2026-12-04_1102.md) | World’s economy faces threat of AI-driven market crash and fallout from Middle East war,… |
 | 10:45 | 5 | [2026-12-04_1045.md](2026-12-04_1045.md) | INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin |
 | 10:26 | 3 | [2026-12-04_1026.md](2026-12-04_1026.md) | Tech companies back US call to upgrade digital security systems as AI fears mount |
 | 10:06 | 7 | [2026-12-04_1006.md](2026-12-04_1006.md) | Fears over OpenAI missing revenue targets prompt tech sell-off |
