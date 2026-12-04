@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **20** digests · **51** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **21** digests · **54** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:18 | 3 | [2026-12-04_0918.md](2026-12-04_0918.md) | Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling |
 | 09:02 | 4 | [2026-12-04_0902.md](2026-12-04_0902.md) | Claude Coach: Wie ich mithilfe von KI meine Bestzeit im Halbmarathon schlagen wollte |
 | 08:47 | 3 | [2026-12-04_0847.md](2026-12-04_0847.md) | Билеты на концерты, кино и спектакли появились в «Одноклассниках» |
 | 08:17 | 4 | [2026-12-04_0817.md](2026-12-04_0817.md) | Affäre mit Chip-Kundin: Nvidia-Chef Huang gerät im US-Senat unter Druck |
