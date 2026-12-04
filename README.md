@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **12** digests · **25** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **13** digests · **29** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:43 | 4 | [2026-12-04_0643.md](2026-12-04_0643.md) | Google Launches MedGemma 2 Healthcare AI With Native Tool Calling |
 | 05:49 | 1 | [2026-12-04_0549.md](2026-12-04_0549.md) | Bitcoin hits two-year low over AI encryption fears |
 | 05:33 | 1 | [2026-12-04_0533.md](2026-12-04_0533.md) | « J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang r… |
 | 04:48 | 3 | [2026-12-04_0448.md](2026-12-04_0448.md) | Three holes and a truck: What the PGA Tour’s AI playbook can teach enterprise IT |
