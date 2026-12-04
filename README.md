@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **41** digests · **169** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **42** digests · **177** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 17:05 | 8 | [2026-12-04_1705.md](2026-12-04_1705.md) | Mitmach-Aktion: Ersetzt KI eure Arbeit? |
 | 16:39 | 7 | [2026-12-04_1639.md](2026-12-04_1639.md) | Китай наступает на пятки США в гонке ИИ — открытые модели отстают от лучших проприетарных… |
 | 16:17 | 3 | [2026-12-04_1617.md](2026-12-04_1617.md) | How AI and emerging applications are reshaping enterprise software procurement: Inside th… |
 | 15:53 | 9 | [2026-12-04_1553.md](2026-12-04_1553.md) | From global regulation to ‘kill switch’: five ways the world could rein in AI |
