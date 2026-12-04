@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **54** digests · **245** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **55** digests · **248** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:48 | 3 | [2026-12-04_2148.md](2026-12-04_2148.md) | Литий больше не нужен? В Австралии запустили батарею ёмкостью 800 кВт·ч из воды и масла |
 | 21:32 | 3 | [2026-12-04_2132.md](2026-12-04_2132.md) | Биткоин рухнул ниже $50 тыс. — инвесторов сильно напугало то, что ИИ когда-то может взлом… |
 | 21:11 | 6 | [2026-12-04_2111.md](2026-12-04_2111.md) | Anthropic Adds Pre-Storage File Checks to Claude Enterprise |
 | 20:44 | 3 | [2026-12-04_2044.md](2026-12-04_2044.md) | Post-quantum encryption upgrades could fall to cloud AI agents |
