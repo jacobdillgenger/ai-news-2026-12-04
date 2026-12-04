@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **47** digests · **210** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **48** digests · **217** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 19:14 | 7 | [2026-12-04_1914.md](2026-12-04_1914.md) | ‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriou… |
 | 18:51 | 5 | [2026-12-04_1851.md](2026-12-04_1851.md) | Anzeige: Microsoft 365 Copilot sicher integrieren und administrieren |
 | 18:35 | 4 | [2026-12-04_1835.md](2026-12-04_1835.md) | AI and the power to transform society |
 | 18:18 | 8 | [2026-12-04_1818.md](2026-12-04_1818.md) | Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model |
