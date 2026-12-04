@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **14** digests · **33** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **15** digests · **36** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:22 | 3 | [2026-12-04_0722.md](2026-12-04_0722.md) | Представлены очки Xiaomi нового поколения. В подарок предлагают чемодан или трекер Xiaomi… |
 | 07:03 | 4 | [2026-12-04_0703.md](2026-12-04_0703.md) | Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds |
 | 06:43 | 4 | [2026-12-04_0643.md](2026-12-04_0643.md) | Google Launches MedGemma 2 Healthcare AI With Native Tool Calling |
 | 05:49 | 1 | [2026-12-04_0549.md](2026-12-04_0549.md) | Bitcoin hits two-year low over AI encryption fears |
