@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **53** digests · **242** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **54** digests · **245** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 21:32 | 3 | [2026-12-04_2132.md](2026-12-04_2132.md) | Биткоин рухнул ниже $50 тыс. — инвесторов сильно напугало то, что ИИ когда-то может взлом… |
 | 21:11 | 6 | [2026-12-04_2111.md](2026-12-04_2111.md) | Anthropic Adds Pre-Storage File Checks to Claude Enterprise |
 | 20:44 | 3 | [2026-12-04_2044.md](2026-12-04_2044.md) | Post-quantum encryption upgrades could fall to cloud AI agents |
 | 20:26 | 4 | [2026-12-04_2026.md](2026-12-04_2026.md) | Nvidia не успевает сдать финансовый отчёт — напуганные инвесторы обвалили акции на 8 % |
