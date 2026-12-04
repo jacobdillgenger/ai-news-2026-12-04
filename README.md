@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **33** digests · **122** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **34** digests · **124** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 13:43 | 2 | [2026-12-04_1343.md](2026-12-04_1343.md) | Tech giants agree to 10 rules for AI development after meeting with the King |
 | 13:26 | 6 | [2026-12-04_1326.md](2026-12-04_1326.md) | Google is forcing websites to upgrade their encryption by March 2027 or face full-screen… |
 | 13:06 | 4 | [2026-12-04_1306.md](2026-12-04_1306.md) | Reframing reality |
 | 12:46 | 4 | [2026-12-04_1246.md](2026-12-04_1246.md) | Présidentielle 2027 : cinq candidats à l’élection débattront vendredi des usages de l’IA |
