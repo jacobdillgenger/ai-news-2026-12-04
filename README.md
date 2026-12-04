@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **19** digests · **47** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **20** digests · **51** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 09:02 | 4 | [2026-12-04_0902.md](2026-12-04_0902.md) | Claude Coach: Wie ich mithilfe von KI meine Bestzeit im Halbmarathon schlagen wollte |
 | 08:47 | 3 | [2026-12-04_0847.md](2026-12-04_0847.md) | Билеты на концерты, кино и спектакли появились в «Одноклассниках» |
 | 08:17 | 4 | [2026-12-04_0817.md](2026-12-04_0817.md) | Affäre mit Chip-Kundin: Nvidia-Chef Huang gerät im US-Senat unter Druck |
 | 07:59 | 3 | [2026-12-04_0759.md](2026-12-04_0759.md) | У NASA украли колесо от лунохода |
