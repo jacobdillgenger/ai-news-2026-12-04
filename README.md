@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **4** digests · **13** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **5** digests · **14** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 02:29 | 1 | [2026-12-04_0229.md](2026-12-04_0229.md) | Some AI Devs Are Realizing They Rented Way Too Much Compute, Want to Resell It |
 | 02:00 | 2 | [2026-12-04_0200.md](2026-12-04_0200.md) | Analysts Weigh the Business Case for Amazon’s Open-Weight AI Push |
 | 01:31 | 5 | [2026-12-04_0131.md](2026-12-04_0131.md) | Jensen Huang lied to Congress and should be prosecuted, Warren says |
 | 00:45 | 1 | [2026-12-04_0045.md](2026-12-04_0045.md) | F5 Plans Zenity Acquisition to Add AI Agent Intent Controls |
