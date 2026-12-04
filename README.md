@@ -1,10 +1,11 @@
 # AI News · 4 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **27** digests · **84** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **28** digests · **91** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 11:37 | 7 | [2026-12-04_1137.md](2026-12-04_1137.md) | AI Deflation to Weigh on Indian IT Growth Until FY29: HSBC |
 | 11:18 | 7 | [2026-12-04_1118.md](2026-12-04_1118.md) | The Missing Layer in the Agentic AI Stack: Resilience |
 | 11:02 | 6 | [2026-12-04_1102.md](2026-12-04_1102.md) | World’s economy faces threat of AI-driven market crash and fallout from Middle East war,… |
 | 10:45 | 5 | [2026-12-04_1045.md](2026-12-04_1045.md) | INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin |
